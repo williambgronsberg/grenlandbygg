@@ -9,11 +9,13 @@ Dette er ikke bedriftens offisielle nettside. Den finner du på [grenlandbygg.no
 
 | Fil | Hva |
 |---|---|
-| `index.html` | Forsiden |
+| `index.html` | Forsiden: huset du kan trykke på, gata med prosjekter, kledningen, tommestokken og banneret |
 | `restaurering/` | Tjenesteside |
 | `prosjekter/hesselbergs-gate/` | Prosjektside |
 | `stil.css`, `skript.js` | Utseende og oppførsel, uten rammeverk eller byggesteg |
 | `img/`, `font/` | Bilder i WebP og fonten Archivo |
+
+**Ideen:** siden er bygget som et hus, og bildene fra jobbene er byggematerialene. Hver del av huset (`data-del`) er koblet til en tekst (`data-svar`) med samme navn.
 
 Topp og bunn ligger i hver HTML-fil. Endrer du dem ett sted, må du endre alle tre.
 
@@ -27,7 +29,7 @@ python3 -m http.server 8000
 
 ## Publisering
 
-`williambgronsberg.no` publiseres fra repoet `website-portfolio`. Produksjonsbygget der henter `main` herfra og legger det under `/grenlandbygg/`. Endringer her blir synlige ved neste produksjonsrelease av porteføljen.
+`williambgronsberg.no` publiseres fra repoet `website-portfolio`. Produksjonsbygget der henter `main` herfra og legger det under `/grenlandbygg/`. Endringer her blir synlige ved neste produksjonsrelease av porteføljen. Dev-siden (https://williambgronsberg.github.io/website-portfolio-dev/grenlandbygg/) henter også `main`, ved hver push til porteføljen.
 
 ## Før siden kan tas i bruk
 
